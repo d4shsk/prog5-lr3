@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+*_pb2.py
+*_pb2.pyi
+*_pb2_grpc.py
+practice/library/
+practice/evolution/
