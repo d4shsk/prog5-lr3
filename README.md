@@ -175,3 +175,9 @@ async id=2: A Brief History of Time
 async id=5: Dune
 async id=42: NOT_FOUND
 ```
+
+## Скриншоты
+
+![Запуск сервисов в Docker Compose и тесты в контейнерах](screenshots/docker_compose.png)
+![Главная страница Marketplace](screenshots/homepage.png)
+![Документация OpenAPI (Swagger) и ответ API](screenshots/swagger.png)
